@@ -34,7 +34,6 @@ A fair time first makes the worst deal for one person as small as possible, then
 - Time zones come from the browser's own data (`Intl`), so clock changes and half-hour zones are handled.
 - Nothing is stored or sent, and there is no account.
 - It assumes eight hours of sleep, weekends on Saturday and Sunday, and a sunrise at 06:00 everywhere.
-- It hasn't been tested with users yet.
 
 ## Where things are
 
